@@ -1,0 +1,14 @@
+# IDE directories
+/.idea/
+.vscode/
+
+# Symfony
+.env.local
+.env.*.local
+/public/bundles/
+/var/
+/vendor/
+
+# Composer
+composer.phar
+/composer.lock
